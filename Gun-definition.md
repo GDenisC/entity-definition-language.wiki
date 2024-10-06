@@ -1,5 +1,4 @@
-# gun
-Read state definition if you didnt yet.
+# Gun
 ```
 gun <name> {
     <property> <=> <number>
