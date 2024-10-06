@@ -3,7 +3,7 @@ state <name> {
     <attribute> <=> <number>
 }
 ```
-### let's figure out what this means:
+let's figure out what this means:
 - `state` - a keyword like `class` (but without methods or variables)
 - `<name>` - a name of the state
 - `<attribute>` - a name of attribute, can be `reload`, `recoil`, etc, see example
