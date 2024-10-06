@@ -5,7 +5,7 @@ gun <name> {
 }
 ```
 - <property> - name of a property, can be `length`, `width`, `x`, `y`, `type`, `stats`, `angle`, `aspect`
-- <number> - number, but you can use `d` - diameter of the tank (only `length` and `width`)
+- <number> - number, but you can use `d` - diameter of the tank (you can use it only for `length` and `width`)
 
 # Examples
 ```
